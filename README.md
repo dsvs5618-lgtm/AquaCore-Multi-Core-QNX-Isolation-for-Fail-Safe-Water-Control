@@ -79,7 +79,7 @@ All subsystems run as `SCHED_FIFO` threads (priorities capped at 1–60 to prese
 
 ---
 
-## 7. 2-Minute Demo Video Script (Screen + Hardware Recording)
+## 7. 3-Minute Demo Video Script (Screen + Hardware Recording)
 
 * **0:00 – 0:25 | The Problem & Architecture:**  
   Show the Raspberry Pi 4B, 3x TDS probes, and 5V DC micro-solenoid valves alongside the Momentics console. Explain why single-sensor or monolithic OS water controllers fail under drift, overpressure, or CPU load—and how AquaCore pins each safety layer to dedicated QNX cores.
